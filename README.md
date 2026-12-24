@@ -2,9 +2,7 @@
 
 https://carlosmejia10.github.io
 
-HTML, CSS y JavaScript sin framework ni compilación. Las demos corren en el navegador:
+HTML, CSS y JavaScript sin framework ni compilación.
 
-- `demos/gastos.js`: categorías y cuentas de un grupo (de Fluxo).
-- `demos/pagos.js`: validación y traducción de pagos a SPEI (versión reducida de MIPIT).
-- `demos/pruebas.js`: pruebas de ambas. Se ejecutan con `npm test` o desde la página.
-- `demos/sqljs/`: SQLite compilado a WebAssembly ([sql.js](https://github.com/sql-js/sql.js), licencia MIT).
+- `index.html`: la página. Cada proyecto se expande para ver el detalle.
+- `api/perfil.json`: los datos que la portada pide al cargar y muestra en sus capas de API y datos.

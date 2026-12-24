@@ -1,0 +1,13 @@
+{
+  "nombre": "Carlos Mejía",
+  "rol": "Desarrollador full-stack",
+  "ciudad": "Bogotá",
+  "disponible": "2027-02-05",
+  "proyectos": [
+    { "id": "fluxo", "nombre": "Fluxo", "tipo": "app móvil", "anio": 2026 },
+    { "id": "mipit", "nombre": "MIPIT", "tipo": "pagos", "anio": 2026 },
+    { "id": "icfes", "nombre": "Icfes", "tipo": "datos", "anio": 2026 },
+    { "id": "serviceph", "nombre": "Service PH", "tipo": "sitio web", "anio": 2025 },
+    { "id": "torax", "nombre": "Radiografías", "tipo": "IA", "anio": 2025 }
+  ]
+}
