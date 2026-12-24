@@ -2,7 +2,6 @@
   "nombre": "Carlos Mejía",
   "rol": "Desarrollador full-stack",
   "ciudad": "Bogotá",
-  "disponible": "2027-02-05",
   "proyectos": [
     { "id": "fluxo", "nombre": "Fluxo", "tipo": "app móvil", "anio": 2026 },
     { "id": "mipit", "nombre": "MIPIT", "tipo": "pagos", "anio": 2026 },
